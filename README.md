@@ -24,14 +24,14 @@ I turn business workflows into reliable software: practical, maintainable and sc
 | Area | Technologies |
 |------|--------------|
 | **Frontend** | React.js · Next.js · TypeScript · JavaScript · Tailwind CSS · Redux Toolkit |
-| **Backend** | Node.js · NestJS · REST APIs |
+| **Backend** | Node.js · NestJS · Python · REST APIs |
 | **Databases** | PostgreSQL · MongoDB · Prisma ORM |
 | **Cloud & DevOps** | AWS · Docker · Linux · CI/CD · Jenkins · Git/GitHub |
 | **Architecture** | SaaS systems · Scalable architecture · RBAC · Application security |
 | **AI** | Retrieval-Augmented Generation (RAG) · AI agents · AI-driven dev workflows |
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,nodejs,nestjs,postgres,mongodb,prisma,aws,docker,linux,jenkins,git,github&perline=17" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,nodejs,nestjs,py,postgres,mongodb,prisma,aws,docker,linux,jenkins,git,github&perline=18" alt="Tech stack icons" />
 </p>
 
 ---
