@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Kishore Kumar</h1>
-<h3 align="center">Full-Stack Software Engineer @ <a href="https://github.com/Qualix-Solutions">Qualix Solutions</a> · Building scalable SaaS products, business platforms & automation systems</h3>
+<h3 align="center">Full-Stack Software Engineer @ <a href="https://qualixsolutions.com">Qualix Solutions</a> · Building scalable SaaS products, business platforms & automation systems</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kishore-kumar-jaipal/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
